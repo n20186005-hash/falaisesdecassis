@@ -146,7 +146,83 @@
   <url><loc>https://www.falaisesdecassis.com/guides/faune-cap-canaille/</loc></url>
   <url><loc>https://www.falaisesdecassis.com/guides/pierre-cassis-port-miou/</loc></url>
   <url><loc>https://www.falaisesdecassis.com/guides/baignade-calanques-cassis/</loc></url>
-  <url><loc>https://www.falaisesdecassis.com/guides/deux-jours-cassis/</loc></url>
+  <url>
+    <loc>https://www.falaisesdecassis.com/en/guides/deux-jours-cassis/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.falaisesdecassis.com/en/guides/deux-jours-cassis/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.falaisesdecassis.com/guides/deux-jours-cassis/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.falaisesdecassis.com/ja/guides/deux-jours-cassis/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.falaisesdecassis.com/es/guides/deux-jours-cassis/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.falaisesdecassis.com/de/guides/deux-jours-cassis/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://www.falaisesdecassis.com/zh-TW/guides/deux-jours-cassis/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.falaisesdecassis.com/ko/guides/deux-jours-cassis/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.falaisesdecassis.com/en/guides/deux-jours-cassis/" />
+  </url>
+  <url>
+    <loc>https://www.falaisesdecassis.com/guides/deux-jours-cassis/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.falaisesdecassis.com/en/guides/deux-jours-cassis/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.falaisesdecassis.com/guides/deux-jours-cassis/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.falaisesdecassis.com/ja/guides/deux-jours-cassis/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.falaisesdecassis.com/es/guides/deux-jours-cassis/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.falaisesdecassis.com/de/guides/deux-jours-cassis/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://www.falaisesdecassis.com/zh-TW/guides/deux-jours-cassis/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.falaisesdecassis.com/ko/guides/deux-jours-cassis/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.falaisesdecassis.com/en/guides/deux-jours-cassis/" />
+  </url>
+  <url>
+    <loc>https://www.falaisesdecassis.com/ja/guides/deux-jours-cassis/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.falaisesdecassis.com/en/guides/deux-jours-cassis/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.falaisesdecassis.com/guides/deux-jours-cassis/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.falaisesdecassis.com/ja/guides/deux-jours-cassis/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.falaisesdecassis.com/es/guides/deux-jours-cassis/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.falaisesdecassis.com/de/guides/deux-jours-cassis/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://www.falaisesdecassis.com/zh-TW/guides/deux-jours-cassis/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.falaisesdecassis.com/ko/guides/deux-jours-cassis/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.falaisesdecassis.com/en/guides/deux-jours-cassis/" />
+  </url>
+  <url>
+    <loc>https://www.falaisesdecassis.com/es/guides/deux-jours-cassis/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.falaisesdecassis.com/en/guides/deux-jours-cassis/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.falaisesdecassis.com/guides/deux-jours-cassis/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.falaisesdecassis.com/ja/guides/deux-jours-cassis/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.falaisesdecassis.com/es/guides/deux-jours-cassis/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.falaisesdecassis.com/de/guides/deux-jours-cassis/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://www.falaisesdecassis.com/zh-TW/guides/deux-jours-cassis/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.falaisesdecassis.com/ko/guides/deux-jours-cassis/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.falaisesdecassis.com/en/guides/deux-jours-cassis/" />
+  </url>
+  <url>
+    <loc>https://www.falaisesdecassis.com/de/guides/deux-jours-cassis/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.falaisesdecassis.com/en/guides/deux-jours-cassis/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.falaisesdecassis.com/guides/deux-jours-cassis/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.falaisesdecassis.com/ja/guides/deux-jours-cassis/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.falaisesdecassis.com/es/guides/deux-jours-cassis/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.falaisesdecassis.com/de/guides/deux-jours-cassis/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://www.falaisesdecassis.com/zh-TW/guides/deux-jours-cassis/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.falaisesdecassis.com/ko/guides/deux-jours-cassis/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.falaisesdecassis.com/en/guides/deux-jours-cassis/" />
+  </url>
+  <url>
+    <loc>https://www.falaisesdecassis.com/zh-TW/guides/deux-jours-cassis/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.falaisesdecassis.com/en/guides/deux-jours-cassis/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.falaisesdecassis.com/guides/deux-jours-cassis/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.falaisesdecassis.com/ja/guides/deux-jours-cassis/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.falaisesdecassis.com/es/guides/deux-jours-cassis/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.falaisesdecassis.com/de/guides/deux-jours-cassis/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://www.falaisesdecassis.com/zh-TW/guides/deux-jours-cassis/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.falaisesdecassis.com/ko/guides/deux-jours-cassis/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.falaisesdecassis.com/en/guides/deux-jours-cassis/" />
+  </url>
+  <url>
+    <loc>https://www.falaisesdecassis.com/ko/guides/deux-jours-cassis/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.falaisesdecassis.com/en/guides/deux-jours-cassis/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.falaisesdecassis.com/guides/deux-jours-cassis/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.falaisesdecassis.com/ja/guides/deux-jours-cassis/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.falaisesdecassis.com/es/guides/deux-jours-cassis/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.falaisesdecassis.com/de/guides/deux-jours-cassis/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://www.falaisesdecassis.com/zh-TW/guides/deux-jours-cassis/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.falaisesdecassis.com/ko/guides/deux-jours-cassis/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.falaisesdecassis.com/en/guides/deux-jours-cassis/" />
+  </url>
   <url><loc>https://www.falaisesdecassis.com/guides/sentier-petit-prince/</loc></url>
   <url><loc>https://www.falaisesdecassis.com/guides/traversee-cassis-la-ciotat/</loc></url>
   <url><loc>https://www.falaisesdecassis.com/guides/escalade-cap-canaille/</loc></url>

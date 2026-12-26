@@ -16,6 +16,37 @@ import { SEO } from "@/components/SEO";
 import translations from "@/assets/translations.json";
 import { posts } from "@/data/posts";
 
+const cassisRouteMap = {
+  "en": {
+    "href": "/en/guides/deux-jours-cassis/",
+    "label": "Two days in Cassis: a map and five routes"
+  },
+  "fr": {
+    "href": "/guides/deux-jours-cassis/",
+    "label": "Cassis en deux jours : carte et cinq itinéraires"
+  },
+  "ja": {
+    "href": "/ja/guides/deux-jours-cassis/",
+    "label": "カシで過ごす2日間：地図と5つのモデルコース"
+  },
+  "es": {
+    "href": "/es/guides/deux-jours-cassis/",
+    "label": "Dos días en Cassis: mapa y cinco itinerarios"
+  },
+  "de": {
+    "href": "/de/guides/deux-jours-cassis/",
+    "label": "Zwei Tage in Cassis: Karte und fünf Routen"
+  },
+  "zh-TW": {
+    "href": "/zh-TW/guides/deux-jours-cassis/",
+    "label": "卡西斯兩日遊地圖：五條主題路線"
+  },
+  "ko": {
+    "href": "/ko/guides/deux-jours-cassis/",
+    "label": "카시스 2일 여행: 지도와 다섯 가지 코스"
+  }
+};
+
 interface BlogProps {
   initialLang?: "en" | "fr" | "ja" | "es" | "de" | "zh-TW" | "ko";
 }
@@ -80,6 +111,12 @@ export default function Blog({ initialLang }: BlogProps) {
         </div>
       </header>
 
+      <div className="mx-auto max-w-6xl px-4 pt-8">
+        <Button asChild variant="outline" className="min-h-12 h-auto whitespace-normal text-left">
+          <a href={cassisRouteMap[lang].href}>{cassisRouteMap[lang].label}</a>
+        </Button>
+      </div>
+
       <section className="mx-auto max-w-6xl px-4 py-8" lang="fr" aria-label="Guides pratiques en français">
         <h2 className="text-2xl font-semibold mb-4">Guides pratiques en français</h2>
         <ul className="space-y-2 underline">
@@ -108,7 +145,6 @@ export default function Blog({ initialLang }: BlogProps) {
           <li><a href="/guides/faune-cap-canaille/">Faune du Cap Canaille : observer les falaises sans déranger</a></li>
           <li><a href="/guides/pierre-cassis-port-miou/">Pierre de Cassis et ancienne carrière de Port-Miou</a></li>
           <li><a href="/guides/baignade-calanques-cassis/">Se baigner dans les Calanques de Cassis : préparer sa sortie</a></li>
-          <li><a href="/guides/deux-jours-cassis/">Deux jours à Cassis : organiser falaises, village et Calanques</a></li>
           <li><a href="/guides/sentier-petit-prince/">Sentier du Petit Prince à Cassis : courte boucle sur la presqu’île</a></li>
           <li><a href="/guides/traversee-cassis-la-ciotat/">Randonnée Cassis–La Ciotat par le Cap Canaille : distance et difficulté</a></li>
           <li><a href="/guides/escalade-cap-canaille/">Escalade au Cap Canaille : vérifier les voies et les fermetures</a></li>
